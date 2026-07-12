@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: hamd_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: hamd
+      POSTGRES_PASSWORD: hamd_dev_password
+      POSTGRES_DB: hamd_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - hamd_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  hamd_postgres_data:

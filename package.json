@@ -1,0 +1,14 @@
+{
+  "name": "hamd-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @hamd/web dev",
+    "build": "pnpm --filter @hamd/web build",
+    "db:generate": "pnpm --filter @hamd/database generate",
+    "db:push": "pnpm --filter @hamd/database push",
+    "db:seed": "pnpm --filter @hamd/database seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.1.0"
+  }
+}

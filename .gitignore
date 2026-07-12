@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.turbo/
+dist/
+*.log
+.DS_Store
+
+# secrets — never commit real env files
+.env
+.env.local
+.env.*.local
+!.env.example
